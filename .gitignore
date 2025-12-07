@@ -1,0 +1,34 @@
+# Ignore virtual environment
+venv/
+
+# Ignore pycache folders
+__pycache__/
+modules/__pycache__/
+
+# Ignore examples folder
+examples/
+
+# Ignore text files
+*.txt
+
+# Ignore capture files
+*.pcap
+*.pcapng
+
+# Ignore logs
+*.log
+
+# Ignore VS Code settings if generated
+.vscode/
+
+# Ignore Python build artifacts
+*.pyc
+*.pyo
+*.pyd
+build/
+dist/
+*.egg-info/
+
+# Ignore Mac/Windows noise
+.DS_Store
+Thumbs.db
